@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selección de Asientos</title>
+    <link rel="stylesheet" href="Estilos/CSS/globales.css">
+    <link rel="stylesheet" href="Estilos/CSS/componentes.css">
+    <link rel="stylesheet" href="Estilos/CSS/pagina_asientos.css">
+</head>
+<body>
+
+    <header class="cabecera-principal">
+        <div class="grupo-izquierda">
+            <button id="btn-volver" class="boton-atras btn-volver-custom">⬅ Volver</button>
+            <h1 class="logo-texto" >Elegir Asientos</h1>
+        </div>
+    </header>
+
+    <main class="contenedor-sala">
+        
+        <div class="info-header-sala">
+            <h2 id="titulo-pelicula" class="titulo-peli-seleccion">Cargando...</h2>
+            <p id="horario-pelicula" class="horario-peli-seleccion">-</p>
+        </div>
+
+        <div class="zona-pantalla">
+            <div class="pantalla-cine"></div>
+            <p class="texto-pantalla">PANTALLA</p>
+        </div>
+
+        <div class="cuadricula-asientos" id="grilla-asientos"></div>
+
+        <div class="leyenda-asientos">
+            <span class="item-leyenda"><span class="bolita gris"></span> Libre</span>
+            <span class="item-leyenda"><span class="bolita oscuro"></span> Ocupado</span>
+            <span class="item-leyenda"><span class="bolita amarillo"></span> Tuyo</span>
+        </div>
+
+    </main>
+
+    <footer class="resumen-compra">
+        <div class="info-pago">
+            <p class="label-resumen">Asientos seleccionados</p>
+            <p id="texto-asientos" class="valor-resumen-asientos">-</p>
+        </div>
+        <div class="info-precio">
+            <p class="precio-total" id="total-precio">$0.00</p>
+        </div>
+        <button id="btn-confirmar" class="boton-continuar btn-confirmar-ancho">Confirmar</button>
+    </footer>
+
+    <script src="js/asientos.js"></script>
+</body>
+</html>

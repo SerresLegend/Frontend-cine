@@ -1,0 +1,66 @@
+.contenedor-imagen-grande {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    max-height: 50vh;
+}
+
+.imagen-fondo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+
+.informacion-pelicula {
+    padding: 20px;
+    margin-top: -60px;
+    position: relative;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.titulo-grande {
+    font-size: 28px;
+    margin-bottom: 10px;
+    line-height: 1.1;
+}
+
+.sinopsis-texto {
+    color: var(--color-texto-gris);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.seccion-horarios-titulo {
+    margin-bottom: 10px;
+    font-size: 16px; 
+    color: var(--color-texto-gris); 
+}
+.seccion-horarios h3 {
+    margin-bottom: 10px;
+}
+.lista-horas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.boton-hora {
+    background-color: var(--color-asiento-libre);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.boton-hora:hover {
+    background-color: var(--color-primario);
+    color: black;
+}

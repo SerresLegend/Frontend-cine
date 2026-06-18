@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrada Confirmada</title>
+    <link rel="stylesheet" href="Estilos/CSS/globales.css">
+    <link rel="stylesheet" href="Estilos/CSS/componentes.css">
+    <link rel="stylesheet" href="Estilos/CSS/pagina_ticket.css">
+</head>
+<body>
+
+    <header class="cabecera-principal">
+        <h1 class="logo-texto">Cine Santa Cruz</h1>
+    </header>
+
+    <main class="contenedor-ticket">
+        
+        <div class="mensaje-exito">
+            <div class="icono-exito">🎉</div>
+            <h2>¡Compra Exitosa!</h2>
+            <p>Gracias por tu compra, <span id="nombre-usuario">fanático</span>. Aquí tienes tus entradas.</p>
+        </div>
+
+        <div class="ticket-virtual">
+            <div class="ticket-header">
+                <h3 id="ticket-titulo">Cargando...</h3>
+                <span class="etiqueta-formato">2D</span>
+            </div>
+            
+            <div class="ticket-body">
+                <div class="dato-ticket">
+                    <span class="label">Cine</span>
+                    <span class="valor">Cine Santa Cruz</span>
+                </div>
+                <div class="dato-ticket">
+                    <span class="label">Fecha y Hora</span>
+                    <span class="valor" id="ticket-horario">--:--</span>
+                </div>
+                <div class="dato-ticket">
+                    <span class="label">Asientos</span>
+                    <span class="valor-grande" id="ticket-asientos">-</span> 
+                </div>
+            </div>
+
+            <div class="ticket-footer">
+                <div class="codigo-qr">
+                    <div class="patron-qr"></div>
+                </div>
+                <p class="codigo-texto" id="ticket-codigo-visual">CÓDIGO: ---</p>
+                <small>Muestra este código en la entrada</small>
+            </div>
+        </div>
+
+        <button id="btn-volver-inicio" class="boton-finalizar btn-volver-home">Volver al Inicio</button>
+
+    </main>
+
+    <script src="js/ticket.js"></script>
+</body>
+</html>

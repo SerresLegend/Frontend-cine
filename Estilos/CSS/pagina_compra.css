@@ -1,0 +1,52 @@
+.contenedor-formulario {
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.tarjeta-resumen {
+    background-color: var(--color-tarjeta);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.grupo-input {
+    margin-bottom: 16px;
+}
+
+.grupo-input label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--color-texto-gris);
+    font-size: 14px;
+}
+
+.grupo-input input {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--color-tarjeta);
+    border: 1px solid #333;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+}
+
+
+.titulo-pagina-pago {
+    margin-left: 20px;
+}
+
+.resumen-item-top {
+    margin-top: 10px;
+}
+
+.separador-resumen {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 15px 0;
+}
+
+.texto-total-pagar {
+    font-size: 18px;
+}

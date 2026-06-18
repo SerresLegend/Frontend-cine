@@ -1,0 +1,36 @@
+:root {
+    --color-fondo: #111319;
+    --color-tarjeta: #1f2330;
+    --color-texto: #ffffff;
+    --color-texto-gris: #9ca3af;
+    --color-primario: #ffd700;
+    --color-asiento-libre: #3d4252;
+    --color-asiento-ocupado: #262a36; 
+    --color-asiento-tuyo: #ffd700;
+    --color-error: #ff4d4d;
+    --fuente-principal: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    padding-bottom: 80px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}

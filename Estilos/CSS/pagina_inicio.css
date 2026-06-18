@@ -1,0 +1,44 @@
+.seccion-cartelera {
+    padding: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titulo-seccion {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.lista-peliculas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.titulo-seccion {
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+
+.mensaje-error-carga {
+    color: var(--color-error);
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+@media (min-width: 600px) {
+    .lista-peliculas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .lista-peliculas {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 24px;
+    }
+    
+
+}

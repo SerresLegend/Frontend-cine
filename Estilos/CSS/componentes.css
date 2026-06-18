@@ -1,0 +1,178 @@
+.cabecera-principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background-color: var(--color-fondo);
+    position: sticky;
+    top: 0; 
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    height: 70px;
+}
+
+.grupo-izquierda {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo-texto {
+    font-size: 24px;
+    font-weight: 800;
+    color: white;
+    margin: 0;
+}
+
+.menu-pc {
+    display: none; 
+    gap: 25px;
+}
+
+.link-pc {
+    color: var(--color-texto-gris);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+    text-transform: uppercase;
+}
+
+.link-pc:hover, .link-pc.activo {
+    color: var(--color-primario);
+}
+
+.grupo-derecha-pc {
+    display: none; 
+    align-items: center;
+    gap: 20px;
+}
+
+.buscador-cabecera {
+    display: flex;
+    background-color: #1f2330;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 5px 15px;
+    align-items: center;
+}
+
+.buscador-cabecera input {
+    background: transparent;
+    border: none;
+    color: white;
+    outline: none;
+    font-size: 14px;
+    width: 200px;
+}
+
+.buscador-cabecera button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.boton-perfil-pc {
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid #333;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+.boton-perfil-pc:hover {
+    background-color: #333;
+}
+
+.precio-total {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-texto);
+    margin-bottom: 0.5rem;
+}
+
+
+
+.tarjeta-peli {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: var(--color-tarjeta);
+    transition: transform 0.2s;
+}
+.tarjeta-peli:active { 
+    transform: scale(0.98); 
+}
+
+.poster-peli { 
+    width: 100%; 
+    aspect-ratio: 2/3; 
+    object-fit: cover; 
+
+}
+.titulo-peli { 
+    padding: 8px; 
+    font-size: 14px; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+
+.etiqueta-estreno, .etiqueta-imax, .etiqueta-3d {
+    position: absolute; top: 8px; right: 8px;
+    background-color: #3b82f6; color: white;
+    font-size: 10px; padding: 4px 8px; border-radius: 12px; font-weight: bold; text-transform: uppercase;
+}
+.etiqueta-imax { background-color: black; border: 1px solid white; }
+
+.boton-atras { font-size: 16px; font-weight: 600; }
+.boton-continuar, .boton-finalizar {
+    background-color: var(--color-primario); color: #000;
+    padding: 12px 24px; border-radius: 12px; font-weight: bold;
+    border: none; font-size: 16px; cursor: pointer; width: 100%; display: block; text-align: center;
+}
+
+
+.barra-navegacion-movil {
+    position: fixed;
+    bottom: 0; left: 0; width: 100%;
+    background-color: #1a1d26;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    border-top: 1px solid #333;
+    z-index: 200;
+}
+
+.nav-item {
+    display: flex; flex-direction: column; align-items: center;
+    font-size: 10px; color: var(--color-texto-gris);
+}
+.nav-item.activo { 
+    color: var(--color-primario); 
+}
+.nav-item span:first-child { 
+    font-size: 20px; margin-bottom: 4px; 
+}
+
+
+
+@media (min-width: 1024px) {
+    
+    .barra-navegacion-movil { 
+        display: none; 
+    }
+
+    .menu-pc { 
+        display: flex; 
+    }
+    
+    .grupo-derecha-pc { 
+        display: flex; 
+    }
+
+    .cabecera-principal { 
+        padding: 16px 40px; 
+    }
+}

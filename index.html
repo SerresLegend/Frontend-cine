@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cine Santa Cruz - Cartelera</title>
+    
+    <link rel="stylesheet" href="Estilos/CSS/globales.css">
+    <link rel="stylesheet" href="Estilos/CSS/componentes.css">
+    <link rel="stylesheet" href="Estilos/CSS/pagina_inicio.css">
+</head>
+<body>
+
+    <header class="cabecera-principal">
+        <div class="grupo-izquierda">
+            <h1 class="logo-texto"> Cine Santa Cruz</h1>
+            
+            <nav class="menu-pc">
+                <a href="index.html" class="link-pc activo">Cartelera</a>
+                <a href="#" class="link-pc">Próximamente</a>
+                <a href="#" class="link-pc">Dulcería</a>
+                <a href="#" class="link-pc">Promociones</a>
+            </nav>
+        </div>
+        <div class="grupo-derecha-pc">
+            <div class="buscador-cabecera">
+                <input type="text" placeholder="Buscar película..." />
+                <button>🔍</button>
+            </div>
+            <a href="#" class="boton-perfil-pc">Mi Cuenta</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="seccion-cartelera">
+            
+            
+            <h2 class="titulo-seccion">En Cartelera</h2>
+
+            <div class="lista-peliculas" id="contenedor-peliculas">
+                <p>Cargando cartelera...</p>
+            </div>
+        </section>
+    </main>
+
+    <nav class="barra-navegacion-movil">
+        <a href="index.html" class="nav-item activo">
+            <span>🎬</span>
+            <span>Cartelera</span>
+        </a>
+        <a href="boton dulceria" class="nav-item">
+            <span>🍿</span>
+            <span>Dulcería</span>
+        </a>
+        <a href="boton para ver mis tickets" class="nav-item">
+            <span>🎫</span>
+            <span>Mis Tickets</span>
+        </a>
+    </nav>
+
+    <script src="js/app.js"></script>
+</body>
+</html> 
